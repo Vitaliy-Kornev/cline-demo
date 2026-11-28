@@ -1,0 +1,8 @@
+{
+  "course": "GenAI for Software Engineering",
+  "categories": [
+    {"name": "Homework", "weight": 0.4, "scores": [95, 88, 92, 79]},
+    {"name": "Project", "weight": 0.3, "scores": [91, 86]},
+    {"name": "Final", "weight": 0.3, "scores": []}
+  ]
+}

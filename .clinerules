@@ -1,0 +1,17 @@
+# Project rules for Cline
+
+## Workflow
+- Research first: read the relevant source files AND tests before proposing changes.
+- In Plan mode, end every plan with a numbered list of files you will touch.
+- After any code change, run `python -m pytest -q` and report the result.
+
+## Code standards
+- Python 3.10+, type hints on every function.
+- Keep functions under 25 lines; prefer data tables over long if/elif chains.
+- Every new behavior gets a pytest test.
+
+## Guardrails
+- NEVER weaken, delete, or skip an existing test just to make it pass.
+  If you believe a test is wrong, stop and explain why instead.
+- Do not add new dependencies.
+- Do not touch files outside this repository.
