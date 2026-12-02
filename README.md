@@ -10,6 +10,6 @@ python -m gradebook data/sample.json
 
 Known issues (left in on purpose for the demo):
 - A category with no scores yet (e.g. the Final, mid-semester) crashes the calculation.
-- Letter grades have no plus/minus. See `docs/SPEC-plus-minus.md`.
+- Letter grades have no plus/minus.
 
 See `DEMO_SCRIPT.md` for the presentation run-through.
